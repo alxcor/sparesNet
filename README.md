@@ -45,4 +45,5 @@ For a working, portable, version, download SparesNet Version.zip from Releases, 
 
 ## Change Log
 
+- **v26.12.05 (Dec. 2026)**: minor adjustments due to changes in the webpage structure
 - **v26.06.20 (June 2026)**: Electron/Vite/Puppeteer platform transition. Introduced dark theme overrides, fully responsive workspace sizing computations, and a unified wizard execution sequence.

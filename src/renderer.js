@@ -525,7 +525,8 @@ document.getElementById('int_mall').onclick = () => {
     const rawData = table.getValueFromCoords(0, selectedRow);
     const data = rawData ? rawData.toString().trim() : '';
     if(data.length > 1){
-        const siteBase = 'https://sieportal.siemens.com/en-ww/products-services/detail/'
+        //const siteBase = 'https://sieportal.siemens.com/en-ww/products-services/detail/'
+        const siteBase = 'https://sieportal.siemens.com/en-us/products-services/detail/'
         const siteEnds = '?tree=CatalogTree';
         const siteName = siteBase + data + siteEnds;
         window.api.openExternal(siteName);

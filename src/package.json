@@ -1,7 +1,7 @@
 {
   "name": "SparesNet",
-  "version": "26.06.20",
-  "description": "Check spare parts availability",
+  "version": "26.12.05",
+  "description": "Check MLFB spare parts availability",
   "main": "main.js",
   "type": "module",
   "scripts": {

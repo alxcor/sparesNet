@@ -442,8 +442,17 @@ ipcMain.on('start_read_pages', async (event, data) => {
                 // Wait for selector and extract
                 const anchorSelector = '.product-metadata-description';
                 await page.waitForSelector(anchorSelector, { timeout: 10000, visible: true });
-                // Locate the target element using a selector
-                const targetElement = await page.$('#specifications');
+                // Locate the target element using a selector (06.2026)
+                //const targetElement = await page.$('#specifications');
+                // Locate the target element using a selector (12.2026)
+                const specSelector = '#specifications, #sectionspecifications, #section-specifications, .commercial-data';
+                await page.waitForSelector(specSelector, { timeout: 5000 }).catch(() => null);
+                const targetElement = await page.$(specSelector);
+                if (targetElement) {
+                        await page.evaluate(el => {
+                                    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }, targetElement);
+                }
                 // Scroll the target element into view, in order to display commercial data
                 await targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 // Dismiss Cookies again
